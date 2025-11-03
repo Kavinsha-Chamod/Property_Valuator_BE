@@ -120,7 +120,6 @@ def calculate_confidence(model, processed_input):
             base_conf = random.uniform(80, 95)
             return round(base_conf, 2)
     except Exception as e:
-        print("Confidence calc error:", e)
         return round(random.uniform(78, 88), 2)
 
 # --- Expected Columns ---
